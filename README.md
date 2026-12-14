@@ -8,8 +8,11 @@ Many sections close with a North Texas note that applies the topic to hot
 summers, alkaline clay, and chloraminated municipal water. Those notes extend
 the general material; they are not the premise of it.
 
-**Status:** final rights closeout in progress. PDFs will be attached to the
-first tagged release.
+**Status:** Book 1, *The Living Soil*, is out now as a free PDF. Books 2
+through 5 are in final polish and will be added to the releases page as each
+one is finished.
+
+**[Download Book 1 (PDF) from the latest release](https://github.com/dstorm3691/living-soil-encyclopedia/releases/latest)**
 
 ---
 
