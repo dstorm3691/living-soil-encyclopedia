@@ -8,8 +8,11 @@ Many sections close with a North Texas note that applies the topic to hot
 summers, alkaline clay, and chloraminated municipal water. Those notes extend
 the general material; they are not the premise of it.
 
-**Status:** final rights closeout in progress. PDFs will be attached to the
-first tagged release.
+## Download the finished books
+
+[All five books by Damon Smith](books/README.md) are available in standard and full-resolution editions. Book 2 includes the Revision 2 safety additions. Use the standard edition for everyday reading or the full-resolution edition for close inspection of illustrations.
+
+[Production notes](books/BUILD.md) · [Edition inventory](books/editions.csv) · [SHA-256 checksums](books/SHA256SUMS.txt)
 
 ---
 
@@ -59,10 +62,9 @@ disclaimer bolted on at the end.
 
 ---
 
-## How it was built
+## Building the earlier working drafts
 
-The manuscript is authored as semantic HTML and rendered to PDF with WeasyPrint.
-One command builds all five books.
+The commands below render the working HTML manuscripts using WeasyPrint. The [finished PDFs](books/README.md) incorporate subsequent editorial, illustration and layout work described in the [production notes](books/BUILD.md).
 
 ```bash
 python build.py --list        # show what it found
@@ -76,7 +78,7 @@ manifest recording page count, file size, and stylesheet for every book.
 ### Repository layout
 
 ```
-LSE_BOOK_[1-5]_*_WORKING.html          the five books, source of truth
+LSE_BOOK_[1-5]_*_WORKING.html          earlier working manuscripts
 LSE_INTERNAL_PRODUCTION_HOLD.html      staging for material not yet placed
 assets/                                figures and photographs
 

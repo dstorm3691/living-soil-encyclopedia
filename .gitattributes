@@ -1,0 +1,5 @@
+books/*.pdf binary
+books/Book_1_The_Living_Soil_Full_Resolution.pdf filter=lfs diff=lfs merge=lfs -text
+books/*.md text eol=lf
+books/*.txt text eol=lf
+books/*.csv text eol=lf
