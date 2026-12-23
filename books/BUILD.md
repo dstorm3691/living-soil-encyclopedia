@@ -32,9 +32,15 @@ pypdf kept page references intact during reordering, added links and bookmarks, 
 
 The build checked the source PDFs against the prior inventory. It compared chapter content streams, existing link and bookmark destinations, page labels and embedded plate images with the prior editions. The split compost chart was checked for the full sequence of text, apart from whitespace and repeated navigation. PDFium rendered every page and compared the extracted text of each Standard and Full Resolution pair, ignoring whitespace. Poppler independently rendered selected pages in each PDF. External links were checked for preservation of their addresses only.
 
-The final editions preserve the destinations of 2,043 prior links and add 139 links per four-book set. The [plate index](Plates.csv) covers 44 subjects on 50 pages. The `page` column gives the chapter page, `plate` gives the PDF label and `pdf_page` counts from the cover. The [image and label register](Image_and_label_sources.csv) contains 62 credit and source records for the photographs and product examples. Original credits remain in each book.
+The final editions preserve the destinations of 2,041 prior links and add 139 links per four-book set. The [plate index](Plates.csv) covers 44 subjects on 50 pages. The `page` column gives the chapter page, `plate` gives the PDF label and `pdf_page` counts from the cover. The [image and label register](Image_and_label_sources.csv) contains 62 credit and source records for the photographs and product examples. Original credits remain in each book.
 
 The [inventory](editions.csv) gives each download’s filename, source revision, original source filename, page count, byte count and SHA-256 hash. For Books 2–5, `original_pages` counts the pages before the plate additions. The first illustrated contents page uses the existing page 4. The remaining guide pages and the visual pages increase the total. Navigation counts apply to Books 2–5. Book 1 remains at Public 13.
+
+### Final navigation and thumbnail checks
+
+The last pass removed two unmarked links from the Book 2 cover. The numbered bookmarks for page 4 in Books 3–5 now say “Illustrated contents,” as does the running header on page 4 in Book 5. The contents thumbnails for plates 63A in Book 3 and 93A in Book 5 now show the complete labels. The full-page illustrations are unchanged.
+
+PDFium rendered and compared all 1,898 pages in these eight PDFs with their previous editions. The only visible differences were the two thumbnail areas and the running header. Extracted text matched exactly apart from that header. Page labels, the remaining link destinations and bookmark destinations were preserved. Poppler provided a second visual check of the affected pages in both formats.
 
 ## Download and verify
 
