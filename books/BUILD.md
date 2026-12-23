@@ -1,6 +1,6 @@
 # How the books were built
 
-Damon Smith wrote the five volumes of *The Living Soil Encyclopedia*. Each book has two complete reader editions. Together the five books contain 1,148 PDF pages in either edition.
+Damon Smith wrote the five volumes of *The Living Soil Encyclopedia*. Each book has two complete reader editions. Together the five books contain 1,158 PDF pages in either edition.
 
 ## From manuscript to reader editions
 
@@ -9,24 +9,32 @@ The original working manuscripts used HTML and print stylesheets. The repository
 | Book | Edition | Production notes |
 |---|---|---|
 | 1 · The Living Soil | Public 13 | The standard PDF uses Ghostscript compression. The larger archive retains the full-resolution illustrations. Each PDF has 209 pages, including the enlarged views. |
-| 2 · Inputs and Amendments | Revision 2 | ReportLab typesetting, six vector drawings in the chapters and enlarged views, and six safety additions. The 313 original pages and 14 visual plates give 327 pages. |
-| 3 · Crops and Guilds | Release 03 | Pages 28 and 28A retain the cross-reference to page 144. The 207 original pages and 12 visual plates give 219 pages. |
-| 4 · Plant Health and Defense | Release 01 | Both tagged editions retain the final editorial corrections. The 232 original pages and eight visual plates give 240 pages. |
-| 5 · Field Companion | Release 02 | The corrections on pages 125 and 127 and the link from page 127 to page 124 remain in place. The 138 original pages and 15 visual plates give 153 pages. |
+| 2 · Inputs and Amendments | Revision 2 | ReportLab typeset the manuscript. Both editions retain the six vector drawings, enlarged views and six safety additions. Each has 330 pages. |
+| 3 · Crops and Guilds | Release 03 | Pages 28 and 28A retain the cross-reference to page 144. Each edition has 221 pages. |
+| 4 · Plant Health and Defense | Release 01 | Both tagged editions retain the final editorial corrections. Each has 241 pages. |
+| 5 · Field Companion | Release 02 | The corrections on pages 125 and 127 and the link from page 127 to page 124 remain in place. Each edition has 157 pages. |
 
 ## Illustrated editions of Books 2–5
 
-The build started with the approved Standard and Full Resolution PDFs of each book. ReportLab produced the new artwork and page layouts. Using pypdf, the build appended the plates in reading order and added page labels, bookmarks, links and accessibility tags. Readers can follow **Open plate** from the original page and **Back to page** from the plate. Original page numbers still work for cross-references.
+The source PDFs were the illustrated Standard and Full Resolution editions of Book 2 Revision 2, Book 3 Release 03, Book 4 Release 01 and Book 5 Release 02. The redesign was applied to each edition separately.
 
-The full-resolution files preserve the source image data for the added photographs. The standard files use smaller versions where this reduces download size. The build considers the largest view of each image, including details, and targets 200 pixels per inch when reducing resolution. Vector artwork remains scalable.
+The earlier illustration pass used ReportLab for the plate layouts. For Standard, the build considered the largest view of each photograph, including details, and targeted 200 pixels per inch when reducing resolution. Full Resolution preserved the source images. Vector drawings remain scalable.
 
-The [plate index](Plates.csv) maps the 44 subjects to 49 pages. The `page` column identifies the original page, `plate` gives the printed plate label and `pdf_page` counts from the first page of the PDF. Match the book number and plate label to the [image and label register](Image_and_label_sources.csv) for 62 source records, including credits, licenses and details of the selections. The register covers the additions. The original credits remain in each volume.
+### Layout
 
-## Quality checks
+ReportLab set the three new covers in Baskerville Old Face and Georgia Italic with the border and ornament from the Book 3 design. The Standard edition uses JPEG compression where it reduces the size of new artwork. The full-resolution edition keeps the original RGB image data and transparency of the new covers. Existing photo streams on the plates remain unchanged in each edition.
 
-Across Books 2–5, all 890 original pages retained their content streams byte for byte. New navigation was added separately. The checks compared extracted text across each edition pair, ignoring whitespace, and verified the destinations of 1,789 existing links in each set. They also checked the new shortcuts, return links and source links. Book 1 remains at Public 13.
+The illustrated contents start on the original page 4 and continue on lettered pages. The original chapter pages keep their text and numbers. Book 2 adds photo details on pages 58, 138, 256 and 287. Plates follow their subject pages, with three adjustments to keep sentences and lists together. Book 3 places 92A after page 95 and 189A after page 190. In Book 5, plates 59A and 60A follow page 60. The two pages of 86B retain all seven repeated fire warnings.
 
-The [inventory](editions.csv) retains the original source filenames and revision names. The byte counts and hashes describe the distributed PDFs. The link counts cover Books 2–5. A blank count means that the link audit did not cover that edition. Private proofs, editorial correspondence and production masters are excluded.
+pypdf kept page references intact during reordering, added links and bookmarks, and updated page labels and the document structure. The plate index records current PDF positions for both formats.
+
+### Checks
+
+The build checked the source PDFs against the prior inventory. It compared chapter content streams, existing link and bookmark destinations, page labels and embedded plate images with the prior editions. The split compost chart was checked for the full sequence of text, apart from whitespace and repeated navigation. PDFium rendered every page and compared the extracted text of each Standard and Full Resolution pair, ignoring whitespace. Poppler independently rendered selected pages in each PDF. External links were checked for preservation of their addresses only.
+
+The final editions preserve the destinations of 2,043 prior links and add 139 links per four-book set. The [plate index](Plates.csv) covers 44 subjects on 50 pages. The `page` column gives the chapter page, `plate` gives the PDF label and `pdf_page` counts from the cover. The [image and label register](Image_and_label_sources.csv) contains 62 credit and source records for the photographs and product examples. Original credits remain in each book.
+
+The [inventory](editions.csv) gives each download’s filename, source revision, original source filename, page count, byte count and SHA-256 hash. For Books 2–5, `original_pages` counts the pages before the plate additions. The first illustrated contents page uses the existing page 4. The remaining guide pages and the visual pages increase the total. Navigation counts apply to Books 2–5. Book 1 remains at Public 13.
 
 ## Download and verify
 

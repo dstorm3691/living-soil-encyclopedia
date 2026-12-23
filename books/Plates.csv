@@ -1,50 +1,51 @@
-﻿book,page,plate,pdf_page,visual,title
-2,23,23A,314,1,Compost and control
-2,27,27A,315,13,Leaf mold and leaf texture
-2,35,35A,316,2,Inside the compost pile
-2,49,49A,317,14,"Straw, hay and wood chips"
-2,58,58A,318,15,Alfalfa meal and pellets
-2,88,88A,319,16,Which bone product?
-2,96,96A,320,17,Fish products side by side
-2,138,138A,321,3,Soybean nodules
-2,148,148A,322,18,Root contact at transplant
-2,215,215A,323,19,Reading two lime labels
-2,248,248A,324,4,Perlite and pumice
-2,256,256A,325,20,"Coir, rice hulls and bark fines"
-2,259,259A,326,21,Finding the strain on a label
-2,287,287A,327,22,Recognizing a particle film
-3,63,63A,208,5,Herb beds in Blackland clay
-3,71,71A,209,23,Chives and garlic chives
-3,90,90A,210,6,Tomato seedlings
-3,92,92A,211,24,Two tomato growth habits
-3,105,105A,212,25,Tomatillos in the bed
-3,113,113A,213,26,Squash cover at flowering
-3,133,133A,214,27,Bush beans and pole beans
-3,137,137A,215,28,A corn block seen from above
-3,142,142A,216,29,Okra pods at different sizes
-3,144,144A,217,30,Sweet potato slips on a ridge
-3,167,167A,218,31,Garlic bulb wrappers
-3,189,189A,219,7,Strawberry crown at soil level
-4,49,49A,233,32,Lady beetle life stages
-4,55,55A,234,33,What is in the aphid colony?
-4,57,57A,235,8,"Mites, whiteflies and thrips"
-4,74,74A,236,34,Hornworm with and without cocoons
-4,78,78A,237,9,Legume nodules on soybean
-4,140,140A,238,10,Two mildews on cucumber
-4,144,144A,239,35,Three tomato leaf diseases
-4,163,163A,240,36,Which end of the fruit?
-5,12,12A,139,37,Tracing a dry spot
-5,15,15A,140,11,Three points on one drip line
-5,22,22A,141,38,What a worn blade leaves behind
-5,22,22B,142,38,The stems and the blades
-5,29,29A,143,39,Inside a cover-crop nodule
-5,34,34A,144,40,Roots at the pot wall
-5,59,59A,145,41,The walk back to the gate
-5,60,60A,146,42,Where to look on a plant
-5,84,84A,147,12,Pest damage identification
-5,84,84B,148,12,Pest damage actions and safety
-5,85,85A,149,43,Tree 3 - Growth
-5,85,85B,150,43,Tree 4 - Root and stem issues
-5,86,86A,151,43,Tree 5 - Germination and seedling death
-5,86,86B,152,43,Tree 6 - Compost problems
-5,93,93A,153,44,The area that counts
+book,page,plate,pdf_page,visual,title
+2,23,23A,27,1,Compost and control
+2,27,27A,32,13,Leaf mold and leaf texture
+2,35,35A,41,2,Inside the compost pile
+2,49,49A,56,14,"Straw, hay and wood chips"
+2,58,58A,66,15,Alfalfa meal and pellets
+2,88,88A,97,16,Which bone product?
+2,96,96A,106,17,Fish products side by side
+2,138,138A,149,3,Soybean nodules
+2,148,148A,160,18,Root contact at transplant
+2,215,215A,228,19,Reading two lime labels
+2,248,248A,262,4,Perlite and pumice
+2,256,256A,271,20,"Coir, rice hulls and bark fines"
+2,259,259A,275,21,Finding the strain on a label
+2,287,287A,304,22,Recognizing a particle film
+3,63,63A,66,5,Herb beds in Blackland clay
+3,71,71A,75,23,Chives and garlic chives
+3,90,90A,95,6,Tomato seedlings
+3,92,92A,101,24,Two tomato growth habits
+3,105,105A,112,25,Tomatillos in the bed
+3,113,113A,121,26,Squash cover at flowering
+3,133,133A,142,27,Bush beans and pole beans
+3,137,137A,147,28,A corn block seen from above
+3,142,142A,153,29,Okra pods at different sizes
+3,144,144A,156,30,Sweet potato slips on a ridge
+3,167,167A,180,31,Garlic bulb wrappers
+3,189,189A,204,7,Strawberry crown at soil level
+4,49,49A,51,32,Lady beetle life stages
+4,55,55A,58,33,What is in the aphid colony?
+4,57,57A,61,8,"Mites, whiteflies and thrips"
+4,74,74A,79,34,Hornworm with and without cocoons
+4,78,78A,84,9,Legume nodules on soybean
+4,140,140A,147,10,Two mildews on cucumber
+4,144,144A,152,35,Three tomato leaf diseases
+4,163,163A,172,36,Which end of the fruit?
+5,12,12A,16,37,Tracing a dry spot
+5,15,15A,20,11,Three points on one drip line
+5,22,22A,28,38,What a worn blade leaves behind
+5,22,22B,29,38,The stems and the blades
+5,29,29A,37,39,Inside a cover-crop nodule
+5,34,34A,43,40,Roots at the pot wall
+5,59,59A,70,41,The walk back to the gate
+5,60,60A,71,42,Where to look on a plant
+5,84,84A,96,12,Pest damage identification
+5,84,84B,97,12,Pest damage actions and safety
+5,85,85A,99,43,Tree 3 - Growth
+5,85,85B,100,43,Tree 4 - Root and stem issues
+5,86,86A,102,43,Tree 5 - Germination and seedling death
+5,86,86B,103,43,Tree 6 - Compost problems
+5,86,86B.2,104,43,Tree 6 - Compost problems (part 2)
+5,93,93A,112,44,The area that counts

@@ -10,7 +10,7 @@ the general material; they are not the premise of it.
 
 ## Download the finished books
 
-[All five books by Damon Smith](books/README.md) are available in standard and full-resolution editions. Books 2–5 include 49 new visual plates covering 44 subjects. Use **Open plate** on a linked page or choose **Visual plates** in the bookmarks. Book 2 includes the Revision 2 safety additions.
+[All five books by Damon Smith](books/README.md) are available in standard and full-resolution editions. Books 2–5 cover 44 subjects in 50 illustrated pages placed alongside the chapters. Start on **page 4** for the illustrated contents, or select **Open plate** while reading. Book 2 includes the Revision 2 safety additions.
 
 [Plate index](books/Plates.csv) · [Image and label sources](books/Image_and_label_sources.csv) · [Production notes](books/BUILD.md) · [Edition inventory](books/editions.csv) · [SHA-256 checksums](books/SHA256SUMS.txt)
 
