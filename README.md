@@ -10,9 +10,9 @@ the general material; they are not the premise of it.
 
 ## Download the finished books
 
-[All five books by Damon Smith](books/README.md) are available in standard and full-resolution editions. Book 2 includes the Revision 2 safety additions. Use the standard edition for everyday reading or the full-resolution edition for close inspection of illustrations.
+[All five books by Damon Smith](books/README.md) are available in standard and full-resolution editions. Books 2–5 include 49 new visual plates covering 44 subjects. Use **Open plate** on a linked page or choose **Visual plates** in the bookmarks. Book 2 includes the Revision 2 safety additions.
 
-[Production notes](books/BUILD.md) · [Edition inventory](books/editions.csv) · [SHA-256 checksums](books/SHA256SUMS.txt)
+[Plate index](books/Plates.csv) · [Image and label sources](books/Image_and_label_sources.csv) · [Production notes](books/BUILD.md) · [Edition inventory](books/editions.csv) · [SHA-256 checksums](books/SHA256SUMS.txt)
 
 ---
 
@@ -135,17 +135,13 @@ already-extracted plain text.
 
 ### Reproducibility
 
-Every image the books reference resolves inside the repository. Nothing depends
-on a path on the author's machine, an external host, or a link that can rot. A
-fresh clone builds the identical set of PDFs.
+The working manuscripts use the images in this repository. For the finished reader editions, download the PDFs and [verify their checksums](books/BUILD.md#download-and-verify).
 
 ---
 
 ## Images and rights
 
-Most figures were created by the author. The rest are third-party photographs,
-and every one is documented in `LSE_RIGHTS_LEDGER.md`, which is the
-authoritative record.
+The working manuscripts use the [original rights ledger](LSE_RIGHTS_LEDGER.md). The illustrated editions of Books 2–5 also include a [source register](books/Image_and_label_sources.csv) for the new photographs and label examples. Consult the credits in each book and the terms for the specific image before reuse.
 
 Each book's Image Credits section sorts photographs into four groups:
 
